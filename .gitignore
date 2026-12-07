@@ -12,6 +12,9 @@ coverage.*
 # macOS
 .DS_Store
 
+# Local tool cache
+.atl/
+
 # Editors
 .idea/
 .vscode/
