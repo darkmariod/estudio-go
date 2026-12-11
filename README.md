@@ -11,10 +11,22 @@ Librería de referencia: [OsirisRoman/sri-ecuador-go](https://github.com/OsirisR
 |---|---|
 | [`00-pruebas/`](00-pruebas/) | Pruebas del entorno (autocompletado con gopls) |
 | [`neovim/`](neovim/atajos.md) | Atajos de Neovim y plan de práctica |
+| [`git/`](git/fundamentos.md) | Fundamentos de Git: commits, ramas, merge y conflictos, con práctica |
 | [`01-fundamentos/`](01-fundamentos/) | Plan día a día de fundamentos: explicación, ejemplos y ejercicios |
 | `02-sri/` | Reconstrucción de la librería, una etapa por carpeta (se crea en la etapa 1) |
 | `03-laravel-sri/` | Proyecto de Laravel para Go que usa la librería (etapa 11) |
 | `04-panel-admin/` | Panel de administración propio, al estilo de Filament (fase 3) |
+
+## Calendario: 7 al 14 de diciembre de 2026
+
+| Día | Actividad | Dónde |
+|---|---|---|
+| Lunes 7 | [Día 4](01-fundamentos/dia-04/): `if`, `switch` y `for` | Local |
+| Martes 8 | [Día 5](01-fundamentos/dia-05/): arrays, slices y maps | Local |
+| Miércoles 9 | [Día 6](01-fundamentos/dia-06/): structs, métodos y punteros | Local |
+| Jueves 10 | Repaso de los días 4 a 6 y subida a GitHub | Local → GitHub |
+| Viernes 11 | [Fundamentos de Git](git/fundamentos.md): commits, ramas, merge y conflictos | Carpeta de práctica aparte |
+| Lunes 14 | Preparar el commit de la semana (sección 9 de la guía de Git) y subirlo | Local → GitHub |
 
 ## Fase 1 · Fundamentos (días 1 a 12)
 
