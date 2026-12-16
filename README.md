@@ -28,6 +28,17 @@ Librería de referencia: [OsirisRoman/sri-ecuador-go](https://github.com/OsirisR
 | Viernes 11 | [Fundamentos de Git](git/fundamentos.md): commits, ramas, merge y conflictos | Carpeta de práctica aparte |
 | Lunes 14 | Preparar el commit de la semana (sección 9 de la guía de Git) y subirlo | Local → GitHub |
 
+## Regla del lenguaje
+
+Go hasta el **15 de marzo de 2027**. Ese día se revisa con un solo criterio: ¿terminé los fundamentos y tengo algo funcionando?
+
+- **Sí:** seguir con Go y empezar la facturación electrónica.
+- **No, porque Go no me gusta:** pasar a Rust con Loco.rs.
+
+Hasta esa fecha, cualquier lenguaje o framework nuevo se anota aquí y no se toca:
+
+- Loco.rs (Rust, estilo Rails)
+
 ## Fase 1 · Fundamentos (días 1 a 12)
 
 Antes de la librería se estudian los fundamentos del lenguaje, un tema por día, con ejercicios que se resuelven en Neovim. El plan y los ejercicios están en [`01-fundamentos/`](01-fundamentos/README.md) y cada día enlaza sus videos de makigas.
